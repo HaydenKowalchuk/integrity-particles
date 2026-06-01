@@ -1,0 +1,12 @@
+packagecache/*
+.wraplock
+
+cglm-*/*
+glfw-*/*
+stb-*/*
+umka/*
+
+cglm.wrap
+glfw.wrap
+stb.wrap
+umka.wrap
